@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+- [#204](https://github.com/os2display/display-templates/pull/204)
+  - Added archive notice to README.
+
 ## [2.7.0] - 2026-05-01
 
 - [#199](https://github.com/os2display/display-templates/pull/199)
